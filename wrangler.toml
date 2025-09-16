@@ -1,0 +1,26 @@
+name = "vpn-proxy-manager"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# KV Namespaces for data storage
+[[kv_namespaces]]
+binding = "VPN_PROXIES"
+id = "your-proxies-kv-namespace-id"
+
+[[kv_namespaces]]
+binding = "VPN_ACCOUNTS"
+id = "your-accounts-kv-namespace-id"
+
+# Environment variables (optional)
+[env.production.vars]
+# Add your environment variables here
+
+# Development environment
+[env.development]
+[[env.development.kv_namespaces]]
+binding = "VPN_PROXIES"
+id = "dev-proxies-kv-namespace-id"
+
+[[env.development.kv_namespaces]]
+binding = "VPN_ACCOUNTS"
+id = "dev-accounts-kv-namespace-id"

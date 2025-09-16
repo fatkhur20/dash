@@ -1,0 +1,24 @@
+{
+  "name": "vpn-proxy-manager-worker",
+  "version": "1.0.0",
+  "description": "VPN Proxy Management System for Cloudflare Workers",
+  "main": "worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:staging": "wrangler deploy --env staging",
+    "deploy:production": "wrangler deploy --env production"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  },
+  "keywords": [
+    "vpn",
+    "proxy",
+    "cloudflare",
+    "workers",
+    "management"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
